@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Analytics Dashboard</title>
+    <style></style>
+</head>
+<body>
+
+    <div class="dashboard">
+        <h1 class="logo"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span> Analytics</h1>
+        
+        <div class="stat-card">
+            <div class="stat-label">Активні користувачі за останні 30 хв</div>
+            <div class="stat-value" id="user-count">142</div>
+        </div>
+
+        <button class="btn-update" onclick="updateAnalytics()">Оновити дані</button>
+    </div>
+
+    <script>
+        function updateAnalytics() {
+            // Симуляція оновлення даних випадковим числом
+            const randomUsers = Math.floor(Math.random() * (250 - 50 + 1)) + 50;
+            document.getElementById('user-count').innerText = randomUsers;
+        }
+    </script>
+
+</body>
+</html>
